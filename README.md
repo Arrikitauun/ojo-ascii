@@ -52,4 +52,4 @@ pip install ziglang
 | `src/audio.h` | Análisis de audio: FFT, bandas, golpes y compás |
 | `src/main.c` | Ventana, menú, captura de pantalla y de audio (Win32, WASAPI) |
 
-Está escrito en C, sin dependencias externas. Hecho con ayuda de Claude.
+Está escrito en C, sin dependencias externas.
